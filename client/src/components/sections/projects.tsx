@@ -17,7 +17,7 @@ export default function Projects() {
       title: "Decentralized Tokenized Repo System",
       description:
         "Tokenized Repo System — an institutional-style on-chain repurchase agreement protocol that tokenizes U.S. Treasury Bills as collateral (tTBILL) and issues loan tokens against them. Features include atomic DVP settlement, a MarginEngine with deterministic LTV monitoring, a RepoVault for collateral management, a frontend UX for lending/borrowing and portfolio tracking, and a risk engine that computes haircuts, VaR-style stress tests, and keeper automation. Built with Solidity (ERC1400-like tokenized assets), Foundry tests, a React frontend, and a Python quant/risk engine.",
-      image: "https://gateway.pinata.cloud/ipfs/bafybeibmf5sw3ki5dt4lpkd74dnwhw52q2ifxyaypylnnxuc4bdlcewy3q",
+      image: "https://lavender-peculiar-quail-256.mypinata.cloud/ipfs/bafybeibyz2p2r5ryqtdxzk7gtitkcdawcbp2q7cxejf6tlenzapt3ozjmm",
       tags: ["Solidity", "Foundry", "React", "Python", "DEFI", "TypeScript"],
       alt: "Decentralized Tokenized Repo System",
       github: "https://github.com/Aditya-alchemist/Decentralized-Tokenized-Repo-System",
