@@ -131,7 +131,7 @@ export default function Hero() {
             View My Work
           </Button>
           <a
-            href="https://drive.google.com/file/d/1PpwB4ah5nebEXkD8CEZ1SljreY7t0cup/view?usp=sharing"
+            href="https://drive.google.com/file/d/11c4u5DXjsTCUf2y9HM9A8MWASEXGI0VU/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto"
