@@ -1,6 +1,6 @@
 # Blockchain Developer Portfolio
 
-A modern, full-stack Web3 portfolio showcasing blockchain development expertise with real-time wallet integration and decentralized storage.
+A modern, full-stack Web3 portfolio showcasing blockchain development expertise with real-time wallet integration and decentralized storage
 
 
 
